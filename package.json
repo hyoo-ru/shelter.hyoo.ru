@@ -1,6 +1,6 @@
 {
   "name": "hyoo_shelter",
-  "version": "0.0.20261229153443",
+  "version": "0.0.20261230145117",
   "exports": {
     "node": {
       "import": "./node.mjs",
